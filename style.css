@@ -1,0 +1,98 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo e fundo */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #ececec, #f5f5f5, #e0e0e0);
+  color: #2b2b2b;
+  line-height: 1.8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 80px 20px;
+  min-height: 100vh;
+}
+
+/* Container central (maior e mais espaçado) */
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(18px);
+  border-radius: 24px;
+  padding: 60px 70px;
+  max-width: 1100px;
+  width: 100%;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Títulos */
+h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #222;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  border-bottom: 2px solid #c4a76a;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Parágrafos */
+p {
+  font-size: 1.1em;
+  margin: 25px auto;
+  color: #444;
+  max-width: 850px;
+  line-height: 1.9;
+}
+
+/* Linha separadora */
+hr {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  margin: 50px auto;
+  width: 85%;
+}
+
+/* Iframes (vídeos e playlists) */
+iframe {
+  display: block;
+  margin: 0 auto 50px auto;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+}
+
+/* Efeito hover */
+iframe:hover {
+  transform: scale(1.04);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsivo (celular/tablet) */
+@media (max-width: 800px) {
+  .container {
+    padding: 35px 25px;
+  }
+
+  h2 {
+    font-size: 1.6em;
+  }
+
+  p {
+    font-size: 1em;
+  }
+
+  iframe {
+    width: 100%;
+    height: 230px;
+  }
+}
